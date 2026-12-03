@@ -404,12 +404,12 @@ La comunicación mediante MQTT permite separar ambas partes del sistema y transm
 
 ### Detección de carro - LED rojo
 
-![Carro y LED rojo](evidencias/carro_led_rojo_1.jpg)
+![Carro y LED rojo](evidencias/carro_led_rojo_1.png)
 
 ![Carro y LED rojo - segunda prueba](evidencias/carro_led_rojo_2.jpg)
 
 ### Detección de motocicleta - LED verde
 
-![Moto y LED verde](evidencias/moto_led_verde_1.jpg)
+![Moto y LED verde](evidencias/moto_led_verde_1.png)
 
 ![Moto y LED verde - segunda prueba](evidencias/moto_led_verde_2.jpg)
